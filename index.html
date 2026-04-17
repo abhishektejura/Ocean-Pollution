@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pollution Detect</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css">
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg navbar-light bg-white">
+    <!--LOGO-->
+
+    <a class="logo pl-lg-5 ml-lg-5"><img src="../assets/images/logo1.png" alt="logo" /></a>
+    <div class="support2  d-xs-none">
+      
+    </div>
+    <!--Toogle menu -->
+
+    <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#collapsibleNavbar">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <!-- Navbar links -->
+    <div class="collapse navbar-collapse" id="collapsibleNavbar">
+      <ul class="navbar-nav ml-auto mr-xl-5 pr-xl-5">
+        <li class="nav-item">
+          <a class="nav-link" href="../index.html">HOME</a>
+        </li>        
+        <li class="nav-item">
+          <a class="nav-link" href="../CalculatePollution/index.html">Calculate</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">Detect</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="../assets/Sensore/index.html">Sersore</a>
+        </li>
+        <li class="nav-item">
+          <div class="nav-support">
+            <a class="nav-link" href="https://www.greenpeace.org.uk/support-us/" target="_blank" rel="noopener"><span
+                class="support">SUPPORT US</span></a>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </nav>
+  <header>
+    <h1>Pollution Detect</h1>
+    <p>Real-time pollution monitoring system for beaches</p>
+  </header>
+
+  <div class="main-container">
+    <div id="map"></div>
+    <div class="details-container">
+      <h2>Pollution Details</h2>
+      <div id="loading" class="loading">
+        <div class="spinner"></div>
+        <p>Loading data...</p>
+      </div>
+      <div class="info-box">
+        <div><strong>Location:</strong> <span id="location">Click on the map</span></div>
+        <div><strong>Water pH:</strong> <span id="ph">-</span></div>
+        <div><strong>Plastic Pollution:</strong> <span id="plastic">-</span></div>
+        <div><strong>Chemical Pollution:</strong> <span id="chemicals">-</span></div>
+        <div><strong>Oil Spills:</strong> <span id="oil">-</span></div>
+        <div><strong>Microplastics:</strong> <span id="microplastics">-</span></div>
+        <div><strong>Marine Debris:</strong> <span id="debris">-</span></div>
+      </div>
+      <canvas id="pollution-graph"></canvas>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
